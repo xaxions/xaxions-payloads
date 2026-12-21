@@ -4,15 +4,17 @@
     {
       "id": "webkit-autoloader-native-icon",
       "name": "WebKit Autoloader (Native Icon)",
-      "filename": "webkit-autoloader-installer_v0.9.0-dev-97710d0.elf",
-      "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.0/webkit-autoloader-installer_v0.9.0-dev-97710d0.elf",
+      "filename": "webkit-autoloader-installer_v0.9.0-dev-20261221165005.elf",
+      "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.0/webkit-autoloader-installer_v0.9.0-dev-20261221165005.elf",
       "description": "WebKit Autoloader installer with custom native-looking padlock icon.",
       "version": "0.9.0",
       "last_update": "2026-12-21",
       "category": "Exploits",
-      "checksum": "d29ece3267aca0b41619d0f9cdc91d3331707a36f1be524b3a9afa17e3f54b78",
+      "checksum": "c8939772c4a2051d530e4102dc3696cd09e0601ef657a983be9e4af0816f27e4",
       "author": "xaxions (forked from itsPLK)",
-      "source": "https://github.com/itsPLK/ps5-webkit-autoloader"
+      "source": "https://github.com/itsPLK/ps5-webkit-autoloader",
+      "icon_key": "webkit-autoloader-native"
     }
-  ]
+  ],
+  "icons_url": "icons.json"
 }
