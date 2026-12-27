@@ -14,6 +14,20 @@
       "author": "xaxions (forked from itsPLK)",
       "source": "https://github.com/xaxions/ps5-webkit-autoloader-native-icon",
       "icon_key": "webkit-autoloader-native"
+    },
+    {
+      "id": "web-file-manager-native-icon",
+      "name": "PS5 Web File Manager (Native Icon)",
+      "filename": "web-file-mgr-v1.18.elf",
+      "url": "https://github.com/xaxions/ps5-web-file-manager-native-icon/releases/download/v1.18/web-file-mgr-v1.18.elf",
+      "description": "PS5 Web File Manager with custom native-style folder icon.",
+      "version": "1.18",
+      "last_update": "2026-12-27",
+      "category": "File Managers",
+      "checksum": "17c8d3b10381f696e7db9ef306ef80bc4d6cdf13d5208351dc4de83bcac8e6e7",
+      "author": "xaxions (forked from owendswang)",
+      "source": "https://github.com/xaxions/ps5-web-file-manager-native-icon",
+      "icon_key": "web-file-manager-native"
     }
   ],
   "icons_url": "icons.json"
