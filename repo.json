@@ -22,9 +22,9 @@
       "url": "https://github.com/xaxions/ps5-web-file-manager-native-icon/releases/download/v1.18/web-file-mgr-v1.18.elf",
       "description": "PS5 Web File Manager with custom native-style folder icon.",
       "version": "1.18",
-      "last_update": "2026-12-27",
+      "last_update": "2026-12-28",
       "category": "File Managers",
-      "checksum": "be1275969f203589bd51fba5d85f6d0d3da19108b12cae1801ae34a35bc3dd22",
+      "checksum": "b86319ce4d95d7305f621ab9e94f466e62baf80b2b1978c1b1adb3037174e731",
       "author": "xaxions (forked from owendswang)",
       "source": "https://github.com/xaxions/ps5-web-file-manager-native-icon",
       "icon_key": "web-file-manager-native"
