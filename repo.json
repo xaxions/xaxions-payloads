@@ -30,7 +30,7 @@
       "icon_key": "web-file-manager-native"
     },
     {
-      "id": "payload-manager-native-icon",
+      "id": "pldmgr",
       "name": "PS5 Payload Manager (Native Icon)",
       "filename": "pldmgr_v0.6.7.elf",
       "url": "https://github.com/xaxions/ps5-payload-manager-native-icon/releases/download/v0.6.7/pldmgr_v0.6.7.elf",
@@ -38,7 +38,7 @@
       "version": "0.6.7",
       "last_update": "2026-12-31",
       "category": "Utilities & Tools",
-      "checksum": "46fb613dd5808860c674877d926b9142c058c74baffa62b9f9daf6953e3ba1e7",
+      "checksum": "81b4ebd4df242ffe00b2ce7fd6cea080b5c850b02386fef7de0ff6a95c2a0aa2",
       "author": "xaxions (forked from itsPLK)",
       "source": "https://github.com/xaxions/ps5-payload-manager-native-icon",
       "icon_key": "payload-manager-native"
