@@ -37,8 +37,8 @@
       "description": "PS5 Payload Manager with custom native-style icon.",
       "version": "0.6.7",
       "last_update": "2026-12-31",
-      "category": "Utilities",
-      "checksum": "c3db7d83e13a6ec2111f56bc0b4df48ef3935741ad3e71ed66927a25f94f24e9",
+      "category": "Utilities & Tools",
+      "checksum": "46fb613dd5808860c674877d926b9142c058c74baffa62b9f9daf6953e3ba1e7",
       "author": "xaxions (forked from itsPLK)",
       "source": "https://github.com/xaxions/ps5-payload-manager-native-icon",
       "icon_key": "payload-manager-native"
